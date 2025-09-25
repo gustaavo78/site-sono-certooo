@@ -11,12 +11,12 @@ export default function SpecialOffer() {
         Pronto para Noites Melhores?
       </h3>
       <p className="mt-2 max-w-2xl mx-auto text-muted-foreground">
-        Aproveite nossa oferta especial de lançamento! Compre agora e garanta um desconto exclusivo, além de bônus para otimizar ainda mais sua rotina de sono.
+        Aproveite nossa oferta especial de lançamento! Compre agora e tenha acesso imediato a um conteúdo exclusivo, além de bônus para otimizar ainda mais sua rotina de sono.
       </p>
       <div className="mt-8">
         <Button size="lg" className="font-bold text-lg shadow-lg hover:shadow-primary/50 transition-shadow bg-primary text-primary-foreground hover:bg-primary/90">
           <Zap className="mr-2 h-5 w-5" />
-          Quero Dormir Bem Agora
+          Quero Acesso Imediato
         </Button>
       </div>
     </section>

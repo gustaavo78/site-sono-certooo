@@ -12,11 +12,11 @@ const topics = [
 ];
 
 const sleepNotes = [
-    "Melhora a memória e o aprendizado.",
-    "Fortalece o sistema imunológico.",
-    "Reduz o estresse e melhora o humor.",
-    "Ajuda a manter um peso saudável.",
-    "Aumenta a energia e a disposição."
+    "Melhore a memória e o aprendizado.",
+    "Fortaleça o sistema imunológico.",
+    "Reduza o estresse e melhore o humor.",
+    "Acesse um programa guiado e eficaz.",
+    "Aumente sua energia e disposição diária."
 ]
 
 export default function ProductSection() {
@@ -41,7 +41,7 @@ export default function ProductSection() {
             A Chave para Noites Revigorantes
         </h2>
         <p className="text-muted-foreground mb-6">
-            O sono de qualidade é a base para uma vida saudável e produtiva. Descubra como nosso produto pode transformar suas noites.
+            O sono de qualidade é a base para uma vida saudável e produtiva. Descubra como nosso programa virtual pode transformar suas noites.
         </p>
         <ul className="space-y-3 mb-8">
             {sleepNotes.map((note, index) => (
