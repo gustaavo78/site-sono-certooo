@@ -10,6 +10,7 @@ import {
   Clock,
   FlaskConical,
   HelpCircle,
+  Package,
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
@@ -55,20 +56,29 @@ const benefits = [
 
 const faqs = [
     {
+        title: "Este produto é físico ou virtual?",
+        content: "Nosso produto é um programa 100% virtual e online. Após a compra, você receberá acesso imediato a todo o conteúdo, que pode ser acessado de qualquer dispositivo com conexão à internet.",
+        icon: Package
+    },
+    {
         title: "Por quanto tempo devo usar o produto?",
-        content: "Recomendamos o uso contínuo por pelo menos 30 dias para regular seu ciclo de sono. No entanto, muitos usuários relatam benefícios desde a primeira semana. O produto pode ser usado pelo tempo que for necessário para manter a qualidade do seu sono."
+        content: "Recomendamos o uso contínuo por pelo menos 30 dias para regular seu ciclo de sono. No entanto, muitos usuários relatam benefícios desde a primeira semana. O produto pode ser usado pelo tempo que for necessário para manter a qualidade do seu sono.",
+        icon: HelpCircle
     },
     {
         title: "Existem contraindicações?",
-        content: "O produto é natural e seguro para a maioria dos adultos. Gestantes, lactantes e pessoas com condições médicas pré-existentes devem consultar um médico antes de iniciar o uso. Não é recomendado para menores de 18 anos."
+        content: "O produto é natural e seguro para a maioria dos adultos. Gestantes, lactantes e pessoas com condições médicas pré-existentes devem consultar um médico antes de iniciar o uso. Não é recomendado para menores de 18 anos.",
+        icon: HelpCircle
     },
     {
         title: "O produto causa dependência?",
-        content: "Não. Nossa fórmula foi desenvolvida para não causar dependência ou efeitos de 'ressaca' no dia seguinte. Ele age de forma natural para ajudar seu corpo a reencontrar o ritmo de sono ideal."
+        content: "Não. Nossa fórmula foi desenvolvida para não causar dependência ou efeitos de 'ressaca' no dia seguinte. Ele age de forma natural para ajudar seu corpo a reencontrar o ritmo de sono ideal.",
+        icon: HelpCircle
     },
     {
         title: "Posso tomar com outros medicamentos?",
-        content: "Embora seja natural, recomendamos que você converse com seu médico ou farmacêutico antes de combinar nosso produto com outros medicamentos para garantir que não haja interações."
+        content: "Embora seja natural, recomendamos que você converse com seu médico ou farmacêutico antes de combinar nosso produto com outros medicamentos para garantir que não haja interações.",
+        icon: HelpCircle
     },
 ]
 
@@ -105,7 +115,7 @@ export default function InfoAccordion() {
             <AccordionItem value={`faq-${index}`} key={index}>
               <AccordionTrigger className="text-lg hover:no-underline">
                  <div className="flex items-center gap-4">
-                  <HelpCircle className="h-6 w-6 text-primary" />
+                  <item.icon className="h-6 w-6 text-primary" />
                   <span className="font-semibold text-left">{item.title}</span>
                  </div>
               </AccordionTrigger>
