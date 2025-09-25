@@ -1,3 +1,22 @@
+import Hero from "@/components/sections/Hero";
+import InfoAccordion from "@/components/sections/InfoAccordion";
+import Testimonials from "@/components/sections/Testimonials";
+import Guarantee from "@/components/sections/Guarantee";
+import SpecialOffer from "@/components/sections/SpecialOffer";
+import { Separator } from "@/components/ui/separator";
+
 export default function Home() {
-  return <></>;
+  return (
+    <main className="flex flex-col items-center justify-center min-h-screen w-full">
+      <div className="w-full max-w-4xl mx-auto px-4 py-16 sm:px-6 lg:px-8 space-y-20">
+        <Hero />
+        <InfoAccordion />
+        <Separator />
+        <Testimonials />
+        <Guarantee />
+        <Separator />
+        <SpecialOffer />
+      </div>
+    </main>
+  );
 }
