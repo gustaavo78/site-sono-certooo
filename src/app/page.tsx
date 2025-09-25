@@ -1,4 +1,5 @@
 import Hero from "@/components/sections/Hero";
+import ProductSection from "@/components/sections/ProductSection";
 import InfoAccordion from "@/components/sections/InfoAccordion";
 import Testimonials from "@/components/sections/Testimonials";
 import Guarantee from "@/components/sections/Guarantee";
@@ -10,12 +11,21 @@ export default function Home() {
     <main className="flex flex-col items-center justify-center min-h-screen w-full">
       <div className="w-full max-w-4xl mx-auto px-4 py-16 sm:px-6 lg:px-8 space-y-20">
         <Hero />
-        <InfoAccordion />
+        <ProductSection />
+        <section id="beneficios">
+          <InfoAccordion />
+        </section>
         <Separator />
-        <Testimonials />
-        <Guarantee />
+        <section id="depoimentos">
+          <Testimonials />
+        </section>
+        <section id="garantia">
+          <Guarantee />
+        </section>
         <Separator />
-        <SpecialOffer />
+        <section id="oferta">
+          <SpecialOffer />
+        </section>
       </div>
     </main>
   );
