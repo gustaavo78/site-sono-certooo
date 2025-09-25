@@ -11,7 +11,6 @@ import {
   FlaskConical,
   HelpCircle,
   Laptop,
-  Package,
   ShieldCheck,
   Sparkles,
   Users,
@@ -77,6 +76,11 @@ const faqs = [
         content: "Sim! Ao adquirir o programa, você ganha acesso à nossa comunidade exclusiva de membros, onde pode compartilhar experiências e tirar dúvidas. Além disso, nossa equipe de suporte está disponível para ajudar no que for preciso.",
         icon: Users
     },
+    {
+        title: "Este produto é físico ou virtual?",
+        content: "Nosso produto é um programa 100% virtual. Você terá acesso a uma plataforma online com vídeos, guias e ferramentas para melhorar a qualidade do seu sono. Nada será enviado para o seu endereço.",
+        icon: Laptop
+    }
 ]
 
 export default function InfoAccordion() {
