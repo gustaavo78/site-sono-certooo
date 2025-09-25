@@ -54,7 +54,7 @@ export default function ProductSection() {
         <div className="flex flex-wrap gap-4">
           {topics.map((topic, index) => (
             <Link href={topic.href} key={topic.name} passHref>
-              <Button variant="outline" className="animate-fade-in-down" style={{ animationDelay: `${(sleepNotes.length + index) * 100}ms` }}>
+              <Button variant="outline" className="animate-fade-in-down transition-transform duration-300 hover:scale-105" style={{ animationDelay: `${(sleepNotes.length + index) * 100}ms` }}>
                 <topic.icon className="mr-2 h-5 w-5" />
                 {topic.name}
               </Button>
