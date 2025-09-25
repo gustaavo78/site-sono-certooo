@@ -10,9 +10,11 @@ import {
   Clock,
   FlaskConical,
   HelpCircle,
+  Laptop,
   Package,
   ShieldCheck,
   Sparkles,
+  Users,
 } from "lucide-react";
 
 const benefits = [
@@ -56,29 +58,24 @@ const benefits = [
 
 const faqs = [
     {
-        title: "Este produto é físico ou virtual?",
-        content: "Nosso produto é um programa 100% virtual e online. Após a compra, você receberá acesso imediato a todo o conteúdo, que pode ser acessado de qualquer dispositivo com conexão à internet.",
-        icon: Package
+        title: "Como receberei o acesso ao programa?",
+        content: "O acesso é imediato após a confirmação da compra. Você receberá um e-mail com um link exclusivo para acessar todo o conteúdo do programa em nossa plataforma online. Sem esperas, comece a transformar suas noites hoje mesmo.",
+        icon: Laptop
     },
     {
-        title: "Por quanto tempo devo usar o produto?",
-        content: "Recomendamos o uso contínuo por pelo menos 30 dias para regular seu ciclo de sono. No entanto, muitos usuários relatam benefícios desde a primeira semana. O produto pode ser usado pelo tempo que for necessário para manter a qualidade do seu sono.",
+        title: "Preciso de algum equipamento especial?",
+        content: "Não. Tudo o que você precisa é de um dispositivo com acesso à internet, como um computador, tablet ou smartphone. Nosso programa é 100% digital e foi projetado para ser acessível de onde você estiver.",
         icon: HelpCircle
     },
     {
-        title: "Existem contraindicações?",
-        content: "O produto é natural e seguro para a maioria dos adultos. Gestantes, lactantes e pessoas com condições médicas pré-existentes devem consultar um médico antes de iniciar o uso. Não é recomendado para menores de 18 anos.",
-        icon: HelpCircle
+        title: "Por quanto tempo terei acesso ao conteúdo?",
+        content: "Você terá acesso vitalício a todo o material do programa, incluindo todas as futuras atualizações. Assista às aulas e utilize as ferramentas no seu próprio ritmo, quantas vezes quiser.",
+        icon: Clock
     },
     {
-        title: "O produto causa dependência?",
-        content: "Não. Nossa fórmula foi desenvolvida para não causar dependência ou efeitos de 'ressaca' no dia seguinte. Ele age de forma natural para ajudar seu corpo a reencontrar o ritmo de sono ideal.",
-        icon: HelpCircle
-    },
-    {
-        title: "Posso tomar com outros medicamentos?",
-        content: "Embora seja natural, recomendamos que você converse com seu médico ou farmacêutico antes de combinar nosso produto com outros medicamentos para garantir que não haja interações.",
-        icon: HelpCircle
+        title: "Existe algum tipo de suporte ou comunidade?",
+        content: "Sim! Ao adquirir o programa, você ganha acesso à nossa comunidade exclusiva de membros, onde pode compartilhar experiências e tirar dúvidas. Além disso, nossa equipe de suporte está disponível para ajudar no que for preciso.",
+        icon: Users
     },
 ]
 
