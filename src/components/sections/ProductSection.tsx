@@ -25,13 +25,13 @@ export default function ProductSection() {
   return (
     <section className="animate-fade-in-down grid md:grid-cols-2 gap-12 items-center">
       {productImage && (
-        <div className="flex justify-center">
+        <div className="flex justify-center bg-card p-4 rounded-lg shadow-xl">
           <Image
             src={productImage.imageUrl}
             alt={productImage.description}
             width={400}
             height={400}
-            className="rounded-lg shadow-2xl animate-fade-in-down"
+            className="rounded-lg animate-fade-in-down"
             data-ai-hint={productImage.imageHint}
           />
         </div>

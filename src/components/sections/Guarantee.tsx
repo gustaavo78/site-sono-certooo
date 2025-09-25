@@ -2,9 +2,9 @@ import { BadgeCheck } from "lucide-react";
 
 export default function Guarantee() {
   return (
-    <section className="bg-accent/30 rounded-lg p-8 text-center animate-fade-in-down">
-      <div className="flex justify-center items-center mb-4">
-        <BadgeCheck className="w-12 h-12 text-primary" />
+    <section className="bg-card/50 rounded-xl p-8 text-center animate-fade-in-down border border-primary/20 shadow-lg">
+      <div className="inline-block bg-primary/10 p-3 rounded-full mb-4">
+        <BadgeCheck className="w-10 h-10 text-primary" />
       </div>
       <h3 className="font-headline text-2xl font-bold text-foreground">
         Garantia de Satisfação Total

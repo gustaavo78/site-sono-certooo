@@ -1,6 +1,20 @@
 import type {Metadata} from 'next';
 import { Toaster } from "@/components/ui/toaster";
 import './globals.css';
+import { Inter, Lexend_Deca } from 'next/font/google'
+
+const primaryFont = Inter({
+  subsets: ['latin'],
+  variable: '--font-sans',
+  weight: ['400', '700']
+});
+
+const headlineFont = Lexend_Deca({
+  subsets: ['latin'],
+  variable: '--font-headline',
+  weight: ['400', '700'],
+})
+
 
 export const metadata: Metadata = {
   title: 'DormirBem',
@@ -13,12 +27,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" className="dark">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" />
-      </head>
+    <html lang="pt-BR" className={`dark ${primaryFont.variable} ${headlineFont.variable}`}>
       <body className="font-body antialiased">
         {children}
         <Toaster />
