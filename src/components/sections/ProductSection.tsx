@@ -2,13 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2 } from "lucide-react";
+import { CheckCircle2, Gift, Handshake, Medal, MessageSquareQuote } from "lucide-react";
 
 const topics = [
-  { name: "Benefícios", href: "#beneficios" },
-  { name: "Depoimentos", href: "#depoimentos" },
-  { name: "Garantia", href: "#garantia" },
-  { name: "Oferta Especial", href: "#oferta" },
+  { name: "Benefícios", href: "#beneficios", icon: Medal },
+  { name: "Depoimentos", href: "#depoimentos", icon: MessageSquareQuote },
+  { name: "Garantia", href: "#garantia", icon: Handshake },
+  { name: "Oferta Especial", href: "#oferta", icon: Gift },
 ];
 
 const sleepNotes = [
@@ -31,7 +31,7 @@ export default function ProductSection() {
             alt={productImage.description}
             width={400}
             height={400}
-            className="rounded-lg shadow-2xl"
+            className="rounded-lg shadow-2xl animate-fade-in-down"
             data-ai-hint={productImage.imageHint}
           />
         </div>
@@ -45,16 +45,17 @@ export default function ProductSection() {
         </p>
         <ul className="space-y-3 mb-8">
             {sleepNotes.map((note, index) => (
-                <li key={index} className="flex items-start gap-3">
+                <li key={index} className="flex items-start gap-3 animate-fade-in-down" style={{ animationDelay: `${index * 100}ms` }}>
                     <CheckCircle2 className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
                     <span className="text-muted-foreground">{note}</span>
                 </li>
             ))}
         </ul>
         <div className="flex flex-wrap gap-4">
-          {topics.map((topic) => (
+          {topics.map((topic, index) => (
             <Link href={topic.href} key={topic.name} passHref>
-              <Button variant="outline">
+              <Button variant="outline" className="animate-fade-in-down" style={{ animationDelay: `${(sleepNotes.length + index) * 100}ms` }}>
+                <topic.icon className="mr-2 h-5 w-5" />
                 {topic.name}
               </Button>
             </Link>
