@@ -35,12 +35,6 @@ const benefits = [
       "Nosso produto age em harmonia com o seu corpo, regulando os neurotransmissores responsáveis pelo relaxamento e pelo sono. A fórmula estimula a produção de melatonina e acalma o sistema nervoso, facilitando o adormecer e a permanência em um sono profundo. Com o uso contínuo, você notará benefícios de longo prazo na sua disposição e saúde geral.",
   },
   {
-    icon: BookOpenCheck,
-    title: "Evidências Científicas",
-    content:
-      "A eficácia do nosso produto é comprovada por estudos científicos de ponta. Cada componente da fórmula foi pesquisado e validado por sua capacidade de auxiliar no sono. Apresentamos dados transparentes que demonstram como nossa tecnologia inovadora pode transformar suas noites e melhorar sua qualidade de vida.",
-  },
-  {
     icon: Clock,
     title: "Como Incorporar na Rotina",
     content:
