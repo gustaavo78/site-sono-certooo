@@ -51,21 +51,16 @@ export default function Testimonials() {
               <div className="p-1 h-full">
                 <Card className="h-full flex flex-col justify-between shadow-lg hover:shadow-xl transition-shadow duration-300 bg-card">
                   <CardContent className="flex flex-col items-center text-center p-6 space-y-4 flex-grow">
-                    <Avatar className="w-20 h-20 border-2 border-primary">
                       {testimonial.image && (
                         <Image
                           src={testimonial.image.imageUrl}
                           alt={testimonial.name}
-                          width={80}
-                          height={80}
+                          width={400}
+                          height={100}
                           data-ai-hint={testimonial.image.imageHint}
-                          className="rounded-full"
+                          className="rounded-lg"
                         />
                       )}
-                       <AvatarFallback>
-                        <User className="w-10 h-10 text-muted-foreground" />
-                      </AvatarFallback>
-                    </Avatar>
                     <blockquote className="text-base text-muted-foreground italic flex-grow">
                       "{testimonial.quote}"
                     </blockquote>
