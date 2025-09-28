@@ -48,18 +48,16 @@ export default function Testimonials() {
           {testimonials.map((testimonial, index) => (
             <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
               <div className="p-1 h-full">
-                <Card className="h-full flex flex-col justify-between shadow-lg hover:shadow-primary/20 transition-all duration-300 bg-card border border-border/20">
+                <Card className="h-full flex flex-col justify-between shadow-lg hover:shadow-primary/20 transition-all duration-300 bg-card border border-border/20 overflow-hidden">
                   {testimonial.image && (
-                      <CardContent className="p-0">
-                        <Image
-                          src={testimonial.image.imageUrl}
-                          alt={`Depoimento de ${testimonial.name}`}
-                          width={400}
-                          height={400}
-                          data-ai-hint={testimonial.image.imageHint}
-                          className="rounded-t-lg object-cover w-full h-48"
-                        />
-                      </CardContent>
+                      <Image
+                        src={testimonial.image.imageUrl}
+                        alt={`Depoimento de ${testimonial.name}`}
+                        width={400}
+                        height={400}
+                        data-ai-hint={testimonial.image.imageHint}
+                        className="object-cover w-full h-48"
+                      />
                   )}
                   <CardHeader>
                     <div className="flex justify-between items-center">
