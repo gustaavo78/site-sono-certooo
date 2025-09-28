@@ -24,6 +24,10 @@ export default function SpecialOffer() {
           Aproveite nossa oferta especial de lançamento e tenha acesso imediato a um conteúdo transformador.
         </p>
 
+        <p className="mt-6 text-lg font-semibold text-primary animate-fade-in-down">
+            E para você que completou o quiz, preparamos um desconto especial.
+        </p>
+
         <div className="mt-8 flex items-center justify-center gap-x-4">
             <span className="text-4xl font-extrabold text-foreground">Por R$17,90</span>
         </div>
