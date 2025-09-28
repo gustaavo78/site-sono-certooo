@@ -48,7 +48,7 @@ export default function Testimonials() {
           {testimonials.map((testimonial, index) => (
             <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
               <div className="p-1 h-full">
-                <Card className="h-full flex flex-col justify-between shadow-lg hover:shadow-primary/20 transition-all duration-300 bg-card border border-border/20 overflow-hidden">
+                <Card className="h-full flex flex-col justify-start shadow-lg hover:shadow-primary/20 transition-all duration-300 bg-card border border-border/20 overflow-hidden">
                   {testimonial.image && (
                       <Image
                         src={testimonial.image.imageUrl}
@@ -56,7 +56,7 @@ export default function Testimonials() {
                         width={400}
                         height={400}
                         data-ai-hint={testimonial.image.imageHint}
-                        className="object-cover w-full h-48"
+                        className="object-cover w-full"
                       />
                   )}
                   <CardHeader>
@@ -66,7 +66,6 @@ export default function Testimonials() {
                             {[...Array(5)].map((_, i) => <Star key={i} className="w-4 h-4 fill-current" />)}
                         </div>
                     </div>
-                    <CardDescription className="text-muted-foreground pt-2 text-base">"{testimonial.quote}"</CardDescription>
                   </CardHeader>
                 </Card>
               </div>
