@@ -8,11 +8,10 @@ import {
   Award,
   BookOpenCheck,
   Clock,
-  FlaskConical,
   HelpCircle,
   Laptop,
+  MessageSquare,
   Sparkles,
-  Users,
 } from "lucide-react";
 
 const benefits = [
@@ -59,9 +58,9 @@ const faqs = [
         icon: Clock
     },
     {
-        title: "Existe algum tipo de suporte ou comunidade?",
-        content: "Sim! Ao adquirir o programa, você ganha acesso à nossa comunidade exclusiva de membros, onde pode compartilhar experiências e tirar dúvidas. Além disso, nossa equipe de suporte está disponível para ajudar no que for preciso.",
-        icon: Users
+        title: "Existe algum tipo de suporte?",
+        content: "Sim! Oferecemos suporte individual e exclusivo através do WhatsApp para tirar todas as suas dúvidas e acompanhar seu progresso.",
+        icon: MessageSquare
     },
     {
         title: "Este produto é físico ou virtual?",
