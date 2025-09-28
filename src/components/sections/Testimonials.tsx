@@ -7,9 +7,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { Card, CardContent } from "@/components/ui/card";
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { User } from "lucide-react";
 
 const testimonials = [
   {
@@ -61,12 +59,6 @@ export default function Testimonials() {
                           className="rounded-lg"
                         />
                       )}
-                    <blockquote className="text-base text-muted-foreground italic flex-grow">
-                      "{testimonial.quote}"
-                    </blockquote>
-                    <p className="font-bold text-foreground pt-4">
-                      - {testimonial.name}
-                    </p>
                   </CardContent>
                 </Card>
               </div>
