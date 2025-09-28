@@ -18,7 +18,7 @@ const headlineFont = Lexend_Deca({
 
 
 export const metadata: Metadata = {
-  title: 'DormirBem',
+  title: 'Sono Sereno',
   description: 'Sua jornada para um sono reparador começa aqui.',
 };
 
