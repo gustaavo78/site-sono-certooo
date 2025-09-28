@@ -2,12 +2,14 @@ import { Button } from "@/components/ui/button";
 import { BadgePercent, CheckCircle, Zap } from "lucide-react";
 
 const includedFeatures = [
-  "Acesso vitalício ao programa completo",
-  "Técnicas de relaxamento comprovadas",
-  "Guias de meditação para iniciantes e avançados",
-  "Bônus: E-book sobre higiene do sono",
-  "Acesso à comunidade exclusiva de membros",
-  "Suporte prioritário por e-mail",
+  "Estratégias para adormecer em até 5 minutos",
+  "Guia prático para vencer a insônia",
+  "Programa de 7 dias para aliviar a ansiedade",
+  "Chás naturais para um sono reparador",
+  "Controle de telas e cafeína para um sono melhor",
+  "A relação vital entre sono e aparência",
+  "Guia para adormecer em 10-20 minutos",
+  "Dicas e truques para um sono perfeito",
 ];
 
 export default function SpecialOffer() {
