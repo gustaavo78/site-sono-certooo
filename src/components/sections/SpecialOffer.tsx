@@ -1,23 +1,53 @@
 import { Button } from "@/components/ui/button";
-import { BadgePercent, Zap } from "lucide-react";
+import { BadgePercent, CheckCircle, Zap } from "lucide-react";
+
+const includedFeatures = [
+  "Acesso vitalício ao programa completo",
+  "Técnicas de relaxamento comprovadas",
+  "Guias de meditação para iniciantes e avançados",
+  "Bônus: E-book sobre higiene do sono",
+  "Acesso à comunidade exclusiva de membros",
+  "Suporte prioritário por e-mail",
+];
 
 export default function SpecialOffer() {
   return (
     <section className="text-center rounded-xl border border-primary/20 bg-card shadow-xl p-8 animate-fade-in-down">
-       <div className="inline-block bg-primary/10 p-3 rounded-full mb-4">
-        <BadgePercent className="w-10 h-10 text-primary" />
-      </div>
-      <h3 className="font-headline text-3xl font-bold text-foreground">
-        Pronto para Noites Melhores?
-      </h3>
-      <p className="mt-2 max-w-2xl mx-auto text-muted-foreground">
-        Aproveite nossa oferta especial de lançamento! Compre agora e tenha acesso imediato a um conteúdo exclusivo, além de bônus para otimizar ainda mais sua rotina de sono.
-      </p>
-      <div className="mt-8">
-        <Button size="lg" className="font-bold text-lg shadow-lg hover:shadow-primary/50 transition-shadow bg-primary text-primary-foreground hover:bg-primary/90">
-          <Zap className="mr-2 h-5 w-5" />
-          Quero Acesso Imediato
-        </Button>
+      <div className="mx-auto max-w-2xl">
+        <div className="inline-block bg-primary/10 p-3 rounded-full mb-4">
+          <BadgePercent className="w-10 h-10 text-primary" />
+        </div>
+        <h3 className="font-headline text-3xl font-bold text-foreground">
+          Sua Jornada Para um Sono Perfeito Começa Agora
+        </h3>
+        <p className="mt-2 max-w-2xl mx-auto text-muted-foreground">
+          Aproveite nossa oferta especial de lançamento e tenha acesso imediato a um conteúdo transformador.
+        </p>
+
+        <div className="mt-8 flex items-center justify-center gap-x-4">
+            <span className="text-2xl font-bold text-muted-foreground line-through">De R$197</span>
+            <span className="text-4xl font-extrabold text-foreground">Por R$97</span>
+        </div>
+        <p className="mt-2 text-sm text-muted-foreground">ou 12x de R$9,74</p>
+
+        <div className="mt-8">
+            <Button size="lg" className="font-bold text-lg shadow-lg hover:shadow-primary/50 transition-shadow bg-primary text-primary-foreground hover:bg-primary/90 w-full md:w-auto">
+                <Zap className="mr-2 h-5 w-5" />
+                Quero Acesso Imediato
+            </Button>
+        </div>
+
+        <div className="mt-10 text-left">
+            <h4 className="text-xl font-semibold font-headline text-center text-foreground mb-6">Ao garantir seu acesso hoje, você recebe:</h4>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-y-4 gap-x-8 text-muted-foreground">
+                {includedFeatures.map((feature, index) => (
+                <li key={index} className="flex items-center gap-3">
+                    <CheckCircle className="h-5 w-5 flex-shrink-0 text-primary" />
+                    <span>{feature}</span>
+                </li>
+                ))}
+            </ul>
+        </div>
       </div>
     </section>
   );
