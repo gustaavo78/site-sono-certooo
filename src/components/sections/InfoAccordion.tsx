@@ -11,7 +11,6 @@ import {
   FlaskConical,
   HelpCircle,
   Laptop,
-  ShieldCheck,
   Sparkles,
   Users,
 } from "lucide-react";
@@ -34,12 +33,6 @@ const benefits = [
     title: "Como Funciona",
     content:
       "Nosso produto age em harmonia com o seu corpo, regulando os neurotransmissores responsáveis pelo relaxamento e pelo sono. A fórmula estimula a produção de melatonina e acalma o sistema nervoso, facilitando o adormecer e a permanência em um sono profundo. Com o uso contínuo, você notará benefícios de longo prazo na sua disposição e saúde geral.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "É Natural e Seguro?",
-    content:
-      "Absolutamente. Nosso compromisso é com a sua saúde. O produto é 100% natural, formulado sem componentes artificiais ou químicos que possam causar efeitos colaterais. Ele foi aprovado por especialistas do sono e possui certificações que atestam sua segurança e eficácia, oferecendo uma solução tranquila para suas noites.",
   },
   {
     icon: BookOpenCheck,
