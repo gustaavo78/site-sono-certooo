@@ -25,10 +25,8 @@ export default function SpecialOffer() {
         </p>
 
         <div className="mt-8 flex items-center justify-center gap-x-4">
-            <span className="text-2xl font-bold text-muted-foreground line-through">De R$197</span>
-            <span className="text-4xl font-extrabold text-foreground">Por R$97</span>
+            <span className="text-4xl font-extrabold text-foreground">Por R$17,90</span>
         </div>
-        <p className="mt-2 text-sm text-muted-foreground">ou 12x de R$9,74</p>
 
         <div className="mt-8">
             <Button size="lg" className="font-bold text-lg shadow-lg hover:shadow-primary/50 transition-shadow bg-primary text-primary-foreground hover:bg-primary/90 w-full md:w-auto">
