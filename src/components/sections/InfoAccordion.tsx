@@ -50,12 +50,12 @@ const faqs = [
     },
     {
         title: "Preciso de algum equipamento especial?",
-        content: "Não. Tudo o que você precisa é de um dispositivo com acesso à internet, como um computador, tablet ou smartphone. Nosso programa é 100% digital и foi projetado para ser acessível de onde você estiver.",
+        content: "Não. Tudo o que você precisa é de um dispositivo com acesso à internet, como um computador, tablet ou smartphone. Nosso programa é 100% digital e foi projetado para ser acessível de onde você estiver.",
         icon: HelpCircle
     },
     {
         title: "Por quanto tempo terei acesso ao conteúdo?",
-        content: "Você terá acesso vitalício a todo o material do programa, incluindo todas as futuras atualizações. Assista às aulas e utilize as ferramentas no seu próprio ritmo, quantas vezes quiser.",
+        content: "Você terá acesso vitalício a todo o material do programa, incluindo todas as futuras atualizações. Acesse o conteúdo e utilize as ferramentas no seu próprio ritmo, quantas vezes quiser.",
         icon: Clock
     },
     {
@@ -65,7 +65,7 @@ const faqs = [
     },
     {
         title: "Este produto é físico ou virtual?",
-        content: "Nosso produto é um programa 100% virtual. Você terá acesso a uma plataforma online com vídeos, guias e ferramentas para melhorar a qualidade do seu sono. Nada será enviado para o seu endereço.",
+        content: "Nosso produto é um programa 100% virtual. Você terá acesso a uma plataforma online com guias e ferramentas para melhorar a qualidade do seu sono. Nada será enviado para o seu endereço.",
         icon: Laptop
     }
 ]
