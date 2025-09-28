@@ -10,6 +10,7 @@ const includedFeatures = [
   "A relação vital entre sono e aparência",
   "Guia para adormecer em 10-20 minutos",
   "Dicas e truques para um sono perfeito",
+  "Suporte via WhatsApp",
 ];
 
 export default function SpecialOffer() {
@@ -30,7 +31,8 @@ export default function SpecialOffer() {
             E para você que completou o quiz, preparamos um desconto especial.
         </p>
 
-        <div className="mt-8 flex items-center justify-center gap-x-4">
+        <div className="mt-8 flex items-baseline justify-center gap-x-4">
+            <span className="text-xl font-medium text-muted-foreground line-through">De R$37,90</span>
             <span className="text-4xl font-extrabold text-foreground">Por R$17,90</span>
         </div>
 
