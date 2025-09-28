@@ -20,25 +20,25 @@ const benefits = [
     icon: Sparkles,
     title: "Benefícios Imediatos",
     content:
-      "Desde a primeira noite, nosso produto atua para melhorar a qualidade do seu sono. A fórmula de ação rápida foi desenvolvida para proporcionar um descanso mais profundo e eficaz, permitindo que você acorde sentindo-se renovado e com mais energia. Sinta o impacto positivo no seu bem-estar de forma imediata.",
+      "Desde o primeiro dia, nosso programa atua para melhorar a qualidade do seu sono. O método de ação rápida foi desenvolvido para proporcionar um descanso mais profundo e eficaz, permitindo que você acorde sentindo-se renovado e com mais energia. Sinta o impacto positivo no seu bem-estar de forma imediata.",
   },
   {
     icon: Award,
     title: "Por que é Diferente",
     content:
-      "O que nos torna únicos são nossos ingredientes exclusivos, cuidadosamente selecionados para garantir um sono verdadeiramente reparador. Diferente de outras soluções, nosso produto não cria dependência e foca na raiz do problema, promovendo um ciclo de sono natural e saudável. É a escolha superior para quem busca resultados duradouros.",
+      "O que nos torna únicos é nosso método exclusivo, cuidadosamente desenvolvido para garantir um sono verdadeiramente reparador. Diferente de outras soluções, nosso programa não cria dependência e foca na raiz do problema, promovendo um ciclo de sono natural e saudável. É a escolha superior para quem busca resultados duradouros.",
   },
   {
-    icon: FlaskConical,
+    icon: BookOpenCheck,
     title: "Como Funciona",
     content:
-      "Nosso produto age em harmonia com o seu corpo, regulando os neurotransmissores responsáveis pelo relaxamento e pelo sono. A fórmula estimula a produção de melatonina e acalma o sistema nervoso, facilitando o adormecer e a permanência em um sono profundo. Com o uso contínuo, você notará benefícios de longo prazo na sua disposição e saúde geral.",
+      "Nosso programa age em harmonia com sua mente e corpo, ensinando técnicas para regular os gatilhos responsáveis pelo relaxamento e pelo sono. O conteúdo estimula hábitos saudáveis e acalma o sistema nervoso, facilitando o adormecer e a permanência em um sono profundo. Com a prática contínua, você notará benefícios de longo prazo na sua disposição e saúde geral.",
   },
   {
     icon: Clock,
     title: "Como Incorporar na Rotina",
     content:
-      "Para obter os melhores resultados, recomendamos usar o produto 30 minutos antes de deitar. Crie um ritual relaxante: diminua as luzes, evite telas e prepare-se para uma noite de descanso. A consistência é a chave para regular seu ciclo de sono e maximizar os benefícios.",
+      "Para obter os melhores resultados, recomendamos dedicar alguns minutos ao programa antes de deitar. Crie um ritual relaxante: diminua as luzes, evite telas e siga as técnicas ensinadas para se preparar para uma noite de descanso. A consistência é a chave para regular seu ciclo de sono e maximizar os benefícios.",
   },
 ];
 
@@ -50,7 +50,7 @@ const faqs = [
     },
     {
         title: "Preciso de algum equipamento especial?",
-        content: "Não. Tudo o que você precisa é de um dispositivo com acesso à internet, como um computador, tablet ou smartphone. Nosso programa é 100% digital e foi projetado para ser acessível de onde você estiver.",
+        content: "Não. Tudo o que você precisa é de um dispositivo com acesso à internet, como um computador, tablet ou smartphone. Nosso programa é 100% digital и foi projetado para ser acessível de onde você estiver.",
         icon: HelpCircle
     },
     {
