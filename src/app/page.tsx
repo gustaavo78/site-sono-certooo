@@ -1,5 +1,6 @@
 import Hero from "@/components/sections/Hero";
 import ProductSection from "@/components/sections/ProductSection";
+import Maleficios from "@/components/sections/Maleficios";
 import InfoAccordion from "@/components/sections/InfoAccordion";
 import Testimonials from "@/components/sections/Testimonials";
 import Guarantee from "@/components/sections/Guarantee";
@@ -12,6 +13,10 @@ export default function Home() {
       <div className="w-full max-w-4xl mx-auto px-4 pt-6 pb-16 sm:px-6 lg:px-8 space-y-20">
         <Hero />
         <ProductSection />
+        <section id="riscos">
+          <Maleficios />
+        </section>
+        <Separator />
         <section id="beneficios">
           <InfoAccordion />
         </section>

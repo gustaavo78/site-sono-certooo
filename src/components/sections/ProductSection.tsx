@@ -2,9 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2, Gift, Handshake, Medal, MessageSquareQuote } from "lucide-react";
+import { CheckCircle2, Gift, Handshake, Medal, MessageSquareQuote, Skull } from "lucide-react";
 
 const topics = [
+  { name: "Riscos", href: "#riscos", icon: Skull },
   { name: "Benefícios", href: "#beneficios", icon: Medal },
   { name: "Depoimentos", href: "#depoimentos", icon: MessageSquareQuote },
   { name: "Garantia", href: "#garantia", icon: Handshake },
