@@ -50,7 +50,7 @@ export default function ProductSection() {
       </div>
       <div className="text-center">
         <Image 
-            src="https://imgur.com/z0glPeX"
+            src="https://imgur.com/z0glPeX.png"
             alt="Apresentação do produto Sono Certo"
             width={500}
             height={500}
