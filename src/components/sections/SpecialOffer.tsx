@@ -1,5 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { BadgePercent, CheckCircle, Zap } from "lucide-react";
+import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const includedFeatures = [
   "Estratégias para adormecer em até 5 minutos",
@@ -14,6 +16,8 @@ const includedFeatures = [
 ];
 
 export default function SpecialOffer() {
+  const offerImage = PlaceHolderImages.find(img => img.id === "special-offer-image");
+
   return (
     <section className="text-center rounded-xl border border-primary/20 bg-card shadow-xl p-8 animate-fade-in-down">
       <div className="mx-auto max-w-2xl">
@@ -26,6 +30,19 @@ export default function SpecialOffer() {
         <p className="mt-2 max-w-2xl mx-auto text-muted-foreground">
           Aproveite nossa oferta especial de lançamento e tenha acesso imediato a um conteúdo transformador.
         </p>
+
+        {offerImage && (
+            <div className="my-8 animate-fade-in-down">
+                <Image
+                    src={offerImage.imageUrl}
+                    alt={offerImage.description}
+                    width={600}
+                    height={300}
+                    className="rounded-lg shadow-lg mx-auto"
+                    data-ai-hint={offerImage.imageHint}
+                />
+            </div>
+        )}
 
         <p className="mt-6 text-lg font-semibold text-primary animate-fade-in-down">
             E para você que completou o quiz, preparamos um desconto especial.

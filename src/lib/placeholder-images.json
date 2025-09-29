@@ -21,7 +21,7 @@
     {
       "id": "product-image",
       "description": "Apresentação do produto Sono Certo",
-      "imageUrl": "https://i.imgur.com/iO16A0p.png",
+      "imageUrl": "https://i.imgur.com/z0glPeX.png",
       "imageHint": "product presentation"
     },
     {
@@ -29,6 +29,12 @@
       "description": "Mulher dormindo pacificamente",
       "imageUrl": "https://images.unsplash.com/photo-1658928784381-6f68bbcf92f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMHNsZWVwaW5nfGVufDB8fHx8MTc1OTE4NzYyNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman sleeping"
+    },
+    {
+      "id": "special-offer-image",
+      "description": "Imagem da oferta especial Sono Sereno",
+      "imageUrl": "https://i.imgur.com/5N4MEmG.png",
+      "imageHint": "special offer"
     }
   ]
 }
