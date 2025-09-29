@@ -21,7 +21,7 @@
     {
       "id": "product-image",
       "description": "Apresentação do produto Sono Certo",
-      "imageUrl": "https://imgur.com/z0glPeX.png",
+      "imageUrl": "https://imgur.com/5N4MEmG.png",
       "imageHint": "product presentation"
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": "special-offer-image",
       "description": "Imagem da oferta especial Sono Certo",
-      "imageUrl": "https://imgur.com/z0glPeX",
+      "imageUrl": "https://imgur.com/z0glPeX.png",
       "imageHint": "special offer"
     }
   ]
