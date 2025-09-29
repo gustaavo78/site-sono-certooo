@@ -25,8 +25,8 @@ const maleficios = [
 
 export default function Maleficios() {
   return (
-    <section className="bg-destructive/5 rounded-xl p-8 animate-fade-in-down border border-destructive/20 shadow-lg text-center">
-      <div className="inline-block bg-destructive/10 p-3 rounded-full mb-4">
+    <section className="bg-destructive/10 rounded-xl p-8 animate-fade-in-down border border-destructive/30 shadow-2xl shadow-destructive/10 text-center">
+      <div className="inline-block bg-destructive/20 p-3 rounded-full mb-4">
         <Skull className="w-10 h-10 text-destructive" />
       </div>
       <h2 className="font-headline text-3xl font-bold text-destructive mb-4">
