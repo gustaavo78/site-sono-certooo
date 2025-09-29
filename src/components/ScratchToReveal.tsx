@@ -11,6 +11,7 @@ interface ScratchToRevealProps {
   scratchRadius?: number;
   revealPercentage?: number;
   onRevealed?: () => void;
+  backgroundImageUrl?: string; // Adicionando a propriedade para a imagem de fundo
 }
 
 const ScratchToReveal: React.FC<ScratchToRevealProps> = ({
@@ -21,6 +22,7 @@ const ScratchToReveal: React.FC<ScratchToRevealProps> = ({
   scratchRadius = 40,
   revealPercentage = 50,
   onRevealed,
+  backgroundImageUrl, // Usando a nova propriedade
 }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -45,10 +47,10 @@ const ScratchToReveal: React.FC<ScratchToRevealProps> = ({
         };
       } else {
         const gradient = context.createLinearGradient(0, 0, width, height);
-        gradient.addColorStop(0, '#c0c0c0'); // Light silver
-        gradient.addColorStop(0.3, '#a9a9a9'); // Darker silver
-        gradient.addColorStop(0.6, '#d3d3d3'); // Lighter silver
-        gradient.addColorStop(1, '#c0c0c0'); // Light silver
+        gradient.addColorStop(0, '#c0c0c0'); 
+        gradient.addColorStop(0.3, '#a9a9a9'); 
+        gradient.addColorStop(0.6, '#d3d3d3'); 
+        gradient.addColorStop(1, '#c0c0c0'); 
         context.fillStyle = gradient;
         context.fillRect(0, 0, width, height);
         context.globalCompositeOperation = 'destination-out';
@@ -140,7 +142,15 @@ const ScratchToReveal: React.FC<ScratchToRevealProps> = ({
   };
 
   return (
-    <div ref={containerRef} className={cn("relative inline-block cursor-grab active:cursor-grabbing", className)}>
+    <div 
+      ref={containerRef} 
+      className={cn("relative inline-block cursor-grab active:cursor-grabbing", className)}
+      style={backgroundImageUrl ? { 
+        backgroundImage: `url(${backgroundImageUrl})`, 
+        backgroundSize: 'cover',
+        backgroundPosition: 'center'
+      } : {}}
+    >
       <div 
         className={cn(
           "absolute top-0 left-0 w-full h-full transition-opacity duration-1000",
@@ -159,7 +169,9 @@ const ScratchToReveal: React.FC<ScratchToRevealProps> = ({
           onTouchMove={(e) => draw(e.nativeEvent)}
         />
       </div>
-      {children}
+      <div className={cn(isRevealed ? "opacity-100" : "opacity-0")}>
+        {children}
+      </div>
     </div>
   );
 };

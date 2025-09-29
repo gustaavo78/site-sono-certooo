@@ -34,8 +34,13 @@ export default function SpecialOffer() {
 
         <div className="mt-8 flex items-baseline justify-center gap-x-4">
             <span className="text-xl font-medium text-muted-foreground line-through">De R$37,90</span>
-            <ScratchToReveal>
-              <span className="text-4xl font-extrabold text-foreground">Por R$17,90</span>
+            <ScratchToReveal
+                className="rounded-lg"
+                backgroundImageUrl="https://i.imgur.com/uIu3DCN.png"
+            >
+              <div className="px-6 py-2">
+                <span className="text-4xl font-extrabold text-foreground">Por R$17,90</span>
+              </div>
             </ScratchToReveal>
         </div>
 
