@@ -20,8 +20,8 @@
     },
     {
       "id": "product-image",
-      "description": "Apresentação do produto Sono Sereno",
-      "imageUrl": "https://i.imgur.com/z0glPeX.png",
+      "description": "Apresentação do produto Sono Certo",
+      "imageUrl": "https://imgur.com/z0glPeX",
       "imageHint": "product presentation"
     },
     {
@@ -32,8 +32,8 @@
     },
     {
       "id": "special-offer-image",
-      "description": "Imagem da oferta especial Sono Sereno",
-      "imageUrl": "https://i.imgur.com/5N4MEmG.png",
+      "description": "Imagem da oferta especial Sono Certo",
+      "imageUrl": "https://i.imgur.com/lOymw05.png",
       "imageHint": "special offer"
     }
   ]

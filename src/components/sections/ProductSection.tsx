@@ -50,8 +50,8 @@ export default function ProductSection() {
       </div>
       <div className="text-center">
         <Image 
-            src="https://i.imgur.com/z0glPeX.png"
-            alt="Apresentação do produto Sono Sereno"
+            src="https://imgur.com/z0glPeX"
+            alt="Apresentação do produto Sono Certo"
             width={500}
             height={500}
             className="rounded-lg shadow-2xl mx-auto"

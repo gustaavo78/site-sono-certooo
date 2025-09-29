@@ -1,6 +1,7 @@
-import { BedDouble, Gift, Handshake, Medal, MessageSquareQuote, Skull } from "lucide-react";
+import { Gift, Handshake, Medal, MessageSquareQuote, Skull } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import AnimatedSheepLogo from "../AnimatedSheepLogo";
 
 const navLinks = [
   { name: "Riscos", href: "#riscos", icon: Skull },
@@ -16,9 +17,9 @@ export default function Header() {
       <div className="container flex h-16 max-w-screen-2xl items-center justify-between">
         <div className="mr-4 flex items-center">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <BedDouble className="h-6 w-6 text-primary" />
+            <AnimatedSheepLogo className="h-8 w-8 text-primary" />
             <span className="hidden font-bold sm:inline-block font-headline text-foreground">
-              Sono Sereno
+              Sono Certo
             </span>
           </Link>
         </div>
