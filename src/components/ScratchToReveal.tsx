@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 interface ScratchToRevealProps {
   children: React.ReactNode;
   className?: string;
+  coverImageUrl?: string;
   coverColor?: string;
   scratchRadius?: number;
   revealPercentage?: number;
@@ -15,6 +16,7 @@ interface ScratchToRevealProps {
 const ScratchToReveal: React.FC<ScratchToRevealProps> = ({
   children,
   className,
+  coverImageUrl,
   coverColor = "#a0a0a0",
   scratchRadius = 40,
   revealPercentage = 50,
@@ -27,46 +29,69 @@ const ScratchToReveal: React.FC<ScratchToRevealProps> = ({
 
   useEffect(() => {
     const canvas = canvasRef.current;
-    const context = canvas?.getContext('2d');
+    const context = canvas?.getContext('2d', { willReadFrequently: true });
     const container = containerRef.current;
 
     if (!canvas || !context || !container) return;
+
+    const drawCover = (width: number, height: number) => {
+      if (coverImageUrl) {
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        img.src = coverImageUrl;
+        img.onload = () => {
+          context.drawImage(img, 0, 0, width, height);
+          context.globalCompositeOperation = 'destination-out';
+        };
+      } else {
+        const gradient = context.createLinearGradient(0, 0, width, height);
+        gradient.addColorStop(0, '#c0c0c0'); // Light silver
+        gradient.addColorStop(0.3, '#a9a9a9'); // Darker silver
+        gradient.addColorStop(0.6, '#d3d3d3'); // Lighter silver
+        gradient.addColorStop(1, '#c0c0c0'); // Light silver
+        context.fillStyle = gradient;
+        context.fillRect(0, 0, width, height);
+        context.globalCompositeOperation = 'destination-out';
+      }
+    };
 
     const resizeCanvas = () => {
       const { width, height } = container.getBoundingClientRect();
       canvas.width = width;
       canvas.height = height;
-      context.fillStyle = coverColor;
-      context.fillRect(0, 0, width, height);
-      context.globalCompositeOperation = 'destination-out';
+      drawCover(width, height);
     };
 
     const observer = new ResizeObserver(resizeCanvas);
     observer.observe(container);
     
-    resizeCanvas(); // Initial draw
+    resizeCanvas();
 
     return () => observer.disconnect();
 
-  }, [coverColor]);
+  }, [coverColor, coverImageUrl]);
 
   const getScratchPercentage = () => {
     const canvas = canvasRef.current;
-    if (!canvas) return 0;
-    const context = canvas.getContext('2d');
+    if (!canvas || canvas.width === 0 || canvas.height === 0) return 0;
+    const context = canvas.getContext('2d', { willReadFrequently: true });
     if (!context) return 0;
 
-    const imageData = context.getImageData(0, 0, canvas.width, canvas.height);
-    const pixels = imageData.data;
-    let transparentPixels = 0;
+    try {
+      const imageData = context.getImageData(0, 0, canvas.width, canvas.height);
+      const pixels = imageData.data;
+      let transparentPixels = 0;
 
-    for (let i = 3; i < pixels.length; i += 4) {
-      if (pixels[i] === 0) {
-        transparentPixels++;
+      for (let i = 3; i < pixels.length; i += 4) {
+        if (pixels[i] === 0) {
+          transparentPixels++;
+        }
       }
+      return (transparentPixels / (canvas.width * canvas.height)) * 100;
+    } catch (e) {
+      console.error("Could not get image data from canvas:", e);
+      return 0;
     }
-
-    return (transparentPixels / (canvas.width * canvas.height)) * 100;
   };
 
   const checkRevealed = () => {
@@ -75,7 +100,7 @@ const ScratchToReveal: React.FC<ScratchToRevealProps> = ({
       onRevealed?.();
     }
   };
-
+  
   const getEventPosition = (e: MouseEvent | TouchEvent) => {
     if (!canvasRef.current) return null;
     const rect = canvasRef.current.getBoundingClientRect();
@@ -98,9 +123,10 @@ const ScratchToReveal: React.FC<ScratchToRevealProps> = ({
     isDrawing.current = false;
     checkRevealed();
   };
-
+  
   const draw = (e: MouseEvent | TouchEvent) => {
     if (!isDrawing.current || isRevealed) return;
+    e.preventDefault();
     
     const pos = getEventPosition(e);
     if (!pos) return;
@@ -111,20 +137,19 @@ const ScratchToReveal: React.FC<ScratchToRevealProps> = ({
     context.beginPath();
     context.arc(pos.x, pos.y, scratchRadius, 0, Math.PI * 2, true);
     context.fill();
-    e.preventDefault();
   };
 
   return (
-    <div ref={containerRef} className={cn("relative inline-block cursor-grab", className)}>
+    <div ref={containerRef} className={cn("relative inline-block cursor-grab active:cursor-grabbing", className)}>
       <div 
         className={cn(
-          "transition-opacity duration-500",
-          isRevealed ? "opacity-0" : "opacity-100"
+          "absolute top-0 left-0 w-full h-full transition-opacity duration-1000",
+          isRevealed ? "opacity-0 pointer-events-none" : "opacity-100"
         )}
       >
         <canvas
           ref={canvasRef}
-          className="absolute top-0 left-0 w-full h-full"
+          className="w-full h-full"
           onMouseDown={startDrawing}
           onMouseUp={stopDrawing}
           onMouseLeave={stopDrawing}
