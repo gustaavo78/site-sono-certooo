@@ -1,17 +1,17 @@
 import type {Metadata} from 'next';
 import { Toaster } from "@/components/ui/toaster";
 import './globals.css';
-import { Inter, Lexend_Deca } from 'next/font/google'
+import { Lato, Poppins } from 'next/font/google'
 import Header from '@/components/layout/Header';
 import DisableCopy from '@/components/DisableCopy';
 
-const primaryFont = Inter({
+const primaryFont = Lato({
   subsets: ['latin'],
   variable: '--font-sans',
   weight: ['400', '700']
 });
 
-const headlineFont = Lexend_Deca({
+const headlineFont = Poppins({
   subsets: ['latin'],
   variable: '--font-headline',
   weight: ['400', '700'],
