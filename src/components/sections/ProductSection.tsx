@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, Gift, Handshake, Medal, MessageSquareQuote, Skull } from "lucide-react";
 
@@ -36,9 +37,7 @@ export default function ProductSection() {
                 </li>
             ))}
         </ul>
-      </div>
-      <div className="text-left">
-        <div className="flex flex-wrap gap-4 items-center justify-center">
+        <div className="flex flex-wrap gap-4 items-center justify-center md:justify-start">
           {topics.map((topic, index) => (
             <Link href={topic.href} key={topic.name} passHref>
               <Button variant="outline" className="animate-fade-in-down transition-transform duration-300 hover:scale-105" style={{ animationDelay: `${(sleepNotes.length + index) * 100}ms` }}>
@@ -48,6 +47,16 @@ export default function ProductSection() {
             </Link>
           ))}
         </div>
+      </div>
+      <div className="text-center">
+        <Image 
+            src="https://i.imgur.com/z0glPeX.png"
+            alt="Apresentação do produto Sono Sereno"
+            width={500}
+            height={500}
+            className="rounded-lg shadow-2xl mx-auto"
+            data-ai-hint="product presentation"
+        />
       </div>
     </section>
   );
