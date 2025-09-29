@@ -6,6 +6,7 @@ import Testimonials from "@/components/sections/Testimonials";
 import Guarantee from "@/components/sections/Guarantee";
 import SpecialOffer from "@/components/sections/SpecialOffer";
 import { Separator } from "@/components/ui/separator";
+import Footer from "@/components/layout/Footer";
 
 export default function Home() {
   return (
@@ -32,6 +33,7 @@ export default function Home() {
           <SpecialOffer />
         </section>
       </div>
+      <Footer />
     </main>
   );
 }
