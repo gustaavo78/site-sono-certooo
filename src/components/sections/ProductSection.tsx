@@ -1,6 +1,4 @@
-import Image from "next/image";
 import Link from "next/link";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, Gift, Handshake, Medal, MessageSquareQuote, Skull } from "lucide-react";
 
@@ -21,23 +19,9 @@ const sleepNotes = [
 ]
 
 export default function ProductSection() {
-  const productImage2 = PlaceHolderImages.find((img) => img.id === "product-image-2");
-
   return (
     <section className="animate-fade-in-down grid md:grid-cols-2 gap-12 items-center">
-      <div className="flex flex-col items-center gap-4">
-           {productImage2 && (
-              <Image
-                src={productImage2.imageUrl}
-                alt={productImage2.description}
-                width={500}
-                height={625}
-                className="rounded-lg animate-fade-in-down shadow-2xl"
-                data-ai-hint={productImage2.imageHint}
-              />
-          )}
-        </div>
-      <div className="text-left">
+      <div>
         <h2 className="font-headline text-3xl font-bold text-foreground mb-4">
             A Chave para Noites Revigorantes
         </h2>
@@ -52,7 +36,9 @@ export default function ProductSection() {
                 </li>
             ))}
         </ul>
-        <div className="flex flex-wrap gap-4">
+      </div>
+      <div className="text-left">
+        <div className="flex flex-wrap gap-4 items-center justify-center">
           {topics.map((topic, index) => (
             <Link href={topic.href} key={topic.name} passHref>
               <Button variant="outline" className="animate-fade-in-down transition-transform duration-300 hover:scale-105" style={{ animationDelay: `${(sleepNotes.length + index) * 100}ms` }}>
