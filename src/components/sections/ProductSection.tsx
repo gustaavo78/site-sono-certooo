@@ -22,21 +22,32 @@ const sleepNotes = [
 
 export default function ProductSection() {
   const productImage = PlaceHolderImages.find((img) => img.id === "product-image");
+  const productImage2 = PlaceHolderImages.find((img) => img.id === "product-image-2");
 
   return (
     <section className="animate-fade-in-down grid md:grid-cols-2 gap-12 items-center">
-      {productImage && (
-        <div className="flex justify-center">
-          <Image
-            src={productImage.imageUrl}
-            alt={productImage.description}
-            width={500}
-            height={625}
-            className="rounded-lg animate-fade-in-down shadow-2xl"
-            data-ai-hint={productImage.imageHint}
-          />
+      <div className="flex flex-col items-center gap-4">
+          {productImage && (
+              <Image
+                src={productImage.imageUrl}
+                alt={productImage.description}
+                width={500}
+                height={625}
+                className="rounded-lg animate-fade-in-down shadow-2xl"
+                data-ai-hint={productImage.imageHint}
+              />
+          )}
+           {productImage2 && (
+              <Image
+                src={productImage2.imageUrl}
+                alt={productImage2.description}
+                width={500}
+                height={625}
+                className="rounded-lg animate-fade-in-down shadow-2xl"
+                data-ai-hint={productImage2.imageHint}
+              />
+          )}
         </div>
-      )}
       <div className="text-left">
         <h2 className="font-headline text-3xl font-bold text-foreground mb-4">
             A Chave para Noites Revigorantes
