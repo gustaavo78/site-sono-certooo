@@ -4,15 +4,15 @@ import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const includedFeatures = [
-  "Estratégias para adormecer em até 5 minutos",
-  "Guia prático para vencer a insônia",
-  "Programa de 7 dias para aliviar a ansiedade",
-  "Chás naturais para um sono reparador",
-  "Controle de telas e cafeína para um sono melhor",
-  "A relação vital entre sono e aparência",
-  "Guia para adormecer em 10-20 minutos",
-  "Dicas e truques para um sono perfeito",
-  "Suporte via WhatsApp",
+  "Métodos testados para adormecer rapidamente",
+  "O passo a passo para superar a insônia",
+  "Plano guiado para aliviar a ansiedade em 7 dias",
+  "Segredos sobre chás que induzem ao relaxamento",
+  "Como blindar sua rotina contra os sabotadores do sono",
+  "A conexão entre sono e uma aparência rejuvenescida",
+  "Técnicas exclusivas para um descanso profundo",
+  "Dicas práticas para noites de sono perfeitas",
+  "Suporte individual e exclusivo via WhatsApp",
 ];
 
 export default function SpecialOffer() {
