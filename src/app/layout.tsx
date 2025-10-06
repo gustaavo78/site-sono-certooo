@@ -3,7 +3,6 @@ import { Toaster } from "@/components/ui/toaster";
 import './globals.css';
 import { Lato, Poppins } from 'next/font/google'
 import Header from '@/components/layout/Header';
-import DisableCopy from '@/components/DisableCopy';
 
 const primaryFont = Lato({
   subsets: ['latin'],
@@ -31,7 +30,6 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className={`dark ${primaryFont.variable} ${headlineFont.variable}`}>
       <body className="font-body antialiased">
-        <DisableCopy />
         <Header />
         {children}
         <Toaster />
