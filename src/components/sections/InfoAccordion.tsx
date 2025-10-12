@@ -71,21 +71,21 @@ const faqs = [
 
 export default function InfoAccordion() {
   return (
-    <div className="w-full space-y-12 animate-fade-in-down">
+    <div className="w-full space-y-8 sm:space-y-10 lg:space-y-12 animate-fade-in-down">
       <section>
-        <h2 className="font-headline text-3xl font-bold text-center mb-8">
+        <h2 className="font-headline text-2xl sm:text-3xl font-bold text-center mb-4 sm:mb-6 lg:mb-8 px-2">
           Descubra os Benefícios
         </h2>
         <Accordion type="single" collapsible className="w-full">
           {benefits.map((item, index) => (
             <AccordionItem value={`item-${index}`} key={index}>
-              <AccordionTrigger className="text-lg hover:no-underline">
-                <div className="flex items-center gap-4">
-                  <item.icon className="h-6 w-6 text-primary" />
+              <AccordionTrigger className="text-sm sm:text-base lg:text-lg hover:no-underline">
+                <div className="flex items-center gap-2 sm:gap-3 lg:gap-4">
+                  <item.icon className="h-5 w-5 sm:h-6 sm:w-6 text-primary flex-shrink-0" />
                   <span className="font-semibold text-left">{item.title}</span>
                 </div>
               </AccordionTrigger>
-              <AccordionContent className="text-base text-muted-foreground pl-14">
+              <AccordionContent className="text-sm sm:text-base text-muted-foreground pl-8 sm:pl-10 lg:pl-14">
                 {item.content}
               </AccordionContent>
             </AccordionItem>
@@ -94,19 +94,19 @@ export default function InfoAccordion() {
       </section>
 
       <section>
-        <h2 className="font-headline text-3xl font-bold text-center mb-8">
+        <h2 className="font-headline text-2xl sm:text-3xl font-bold text-center mb-4 sm:mb-6 lg:mb-8 px-2">
           Perguntas Frequentes (FAQ)
         </h2>
         <Accordion type="single" collapsible className="w-full">
           {faqs.map((item, index) => (
             <AccordionItem value={`faq-${index}`} key={index}>
-              <AccordionTrigger className="text-lg hover:no-underline">
-                 <div className="flex items-center gap-4">
-                  <item.icon className="h-6 w-6 text-primary" />
+              <AccordionTrigger className="text-sm sm:text-base lg:text-lg hover:no-underline">
+                 <div className="flex items-center gap-2 sm:gap-3 lg:gap-4">
+                  <item.icon className="h-5 w-5 sm:h-6 sm:w-6 text-primary flex-shrink-0" />
                   <span className="font-semibold text-left">{item.title}</span>
                  </div>
               </AccordionTrigger>
-              <AccordionContent className="text-base text-muted-foreground pl-14">
+              <AccordionContent className="text-sm sm:text-base text-muted-foreground pl-8 sm:pl-10 lg:pl-14">
                 {item.content}
               </AccordionContent>
             </AccordionItem>

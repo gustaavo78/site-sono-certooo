@@ -34,7 +34,7 @@ const testimonials = [
 export default function Testimonials() {
   return (
     <section className="w-full animate-fade-in-down">
-      <h2 className="font-headline text-3xl font-bold text-center mb-8">
+      <h2 className="font-headline text-2xl sm:text-3xl font-bold text-center mb-4 sm:mb-6 lg:mb-8 px-2">
         Resultados que Falam por Si
       </h2>
       <Carousel
@@ -44,10 +44,10 @@ export default function Testimonials() {
         }}
         className="w-full"
       >
-        <CarouselContent>
+        <CarouselContent className="-ml-2 sm:-ml-4">
           {testimonials.map((testimonial, index) => (
-            <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-              <div className="p-1 h-full">
+            <CarouselItem key={index} className="pl-2 sm:pl-4 basis-full sm:basis-1/2 lg:basis-1/3">
+              <div className="h-full">
                 <Card className="h-full flex flex-col justify-start shadow-lg hover:shadow-primary/20 transition-all duration-300 bg-card border border-border/20 overflow-hidden">
                   {testimonial.image && (
                       <Image
@@ -56,14 +56,14 @@ export default function Testimonials() {
                         width={400}
                         height={400}
                         data-ai-hint={testimonial.image.imageHint}
-                        className="object-cover w-full"
+                        className="object-cover w-full h-48 sm:h-64"
                       />
                   )}
-                  <CardHeader>
-                    <div className="flex justify-between items-center">
-                        <CardTitle className="font-headline text-xl">{testimonial.name}</CardTitle>
-                        <div className="flex text-primary">
-                            {[...Array(5)].map((_, i) => <Star key={i} className="w-4 h-4 fill-current" />)}
+                  <CardHeader className="p-4 sm:p-6">
+                    <div className="flex justify-between items-center gap-2">
+                        <CardTitle className="font-headline text-lg sm:text-xl">{testimonial.name}</CardTitle>
+                        <div className="flex text-primary flex-shrink-0">
+                            {[...Array(5)].map((_, i) => <Star key={i} className="w-3 h-3 sm:w-4 sm:h-4 fill-current" />)}
                         </div>
                     </div>
                   </CardHeader>
@@ -72,8 +72,8 @@ export default function Testimonials() {
             </CarouselItem>
           ))}
         </CarouselContent>
-        <CarouselPrevious className="ml-8" />
-        <CarouselNext className="mr-8" />
+        <CarouselPrevious className="hidden sm:flex ml-2 sm:ml-8" />
+        <CarouselNext className="hidden sm:flex mr-2 sm:mr-8" />
       </Carousel>
     </section>
   );
